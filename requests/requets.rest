@@ -1,0 +1,19 @@
+POST http://localhost:3001/api/persons
+Content-Type: application/json
+
+{
+    "name": "Arto Hellasdd",
+    "number": "040-123456"
+}
+
+###
+
+GET http://localhost:3001/api/persons
+
+###
+
+GET http://localhost:3001/api/persons/5
+
+### Delete
+
+DELETE http://localhost:3001/api/persons/5
